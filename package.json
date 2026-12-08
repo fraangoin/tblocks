@@ -1,7 +1,8 @@
 {
   "name": "tblocks",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "license": "CC-BY-NC-4.0",
   "type": "module",
   "scripts": {
     "dev": "concurrently \"vite\" \"wait-on http://localhost:5173 && node_modules\\.bin\\electron.cmd electron.js\"",
