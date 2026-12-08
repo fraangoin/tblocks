@@ -15,7 +15,8 @@ TBlocks aporta una solución orientada a usuarios no expertos, para que puedan p
 
 ## Requisitos previos
 
-- Node.js *v20.20.2*
+- Node.js 20 o superior (se recomienda la versión LTS actual).
+  Probado con v20.x.x y v26.x.x.
 - *Google Chrome*
 
 ## Instalación
